@@ -1,0 +1,2802 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & META DATA -->
+    <title>AGSS LEGAL CONSULTANCY | Strategic Legal & Corporate Consultants | UAE</title>
+    <meta name="description" content="AGSS LEGAL CONSULTANCY L.L.C - S.P.C: Premier UAE Corporate Consultants. Specialists in Commercial Litigation, Corporate Tax Strategy, HR Compliance, and Business Setup.">
+    <meta name="keywords" content="Corporate Tax UAE, Commercial Litigation Dubai, HR Consultancy, Business Setup Dubai, Golden Visa, AGSS Legal">
+    <meta name="author" content="AGSS LEGAL CONSULTANCY L.L.C - S.P.C">
+    <meta property="og:title" content="AGSS LEGAL | Strategic Corporate Consultants UAE">
+
+    <!-- LIBRARIES -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <style>
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-light: #F3E5AB;
+            --gold-dark: #8a6d1f;
+            --navy-deep: #020617; 
+            --navy-light: #1e293b;
+            --paper-white: #f8fafc;
+            --platinum: #e2e8f0;
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            background-color: var(--paper-white); 
+            color: var(--navy-deep); 
+            overflow-x: hidden; 
+        }
+
+        /* LIGHT & UNIQUE TEXTURE */
+        .bg-grid-pattern {
+            background-image: linear-gradient(to right, rgba(2, 6, 23, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(2, 6, 23, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+
+        /* Typography */
+        h1, h2, h3, .serif { font-family: 'Cinzel', serif; letter-spacing: 0.01em; }
+        
+        /* Metallic Gold Text */
+        .gold-text { 
+            background: linear-gradient(135deg, #8a6d1f 0%, #D4AF37 40%, #B38728 60%, #8a6d1f 100%); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            background-clip: text;
+            font-weight: 700;
+        }
+
+        /* Light Mode Glassmorphism */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(2, 6, 23, 0.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Enhanced Cards */
+        .service-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -5px rgba(2, 6, 23, 0.1);
+            border-color: var(--gold-primary);
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; width: 100%; height: 3px;
+            background: var(--gold-primary);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.4s ease;
+        }
+        .service-card:hover::after { transform: scaleX(1); }
+
+        /* Chart Containers */
+        .chart-container { position: relative; height: 300px; width: 100%; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        /* Tab Styling */
+        .tab-btn.active { 
+            background: var(--navy-deep); 
+            color: var(--gold-primary);
+            border-color: var(--navy-deep);
+            box-shadow: 0 4px 15px rgba(2, 6, 23, 0.2);
+        }
+
+        /* Animations */
+        .reveal-on-scroll {
+            opacity: 0; transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .reveal-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+
+        /* Navigation Link Hover */
+        .nav-link { position: relative; color: #334155; font-weight: 600; }
+        .nav-link::after {
+            content: ''; position: absolute; width: 0; height: 2px;
+            bottom: -4px; left: 50%; background-color: var(--navy-deep);
+            transition: all 0.3s ease; transform: translateX(-50%);
+        }
+        .nav-link:hover { color: var(--navy-deep); }
+        .nav-link:hover::after { width: 100%; }
+
+        /* Modal Transitions */
+        .modal-enter { opacity: 0; transform: scale(0.95); }
+        .modal-enter-active { opacity: 1; transform: scale(1); transition: all 0.3s ease-out; }
+    </style>
+</head>
+<body class="flex flex-col min-h-screen selection:bg-[#D4AF37] selection:text-white">
+
+    <!-- CANVAS BACKGROUND (Gold Particles on Light) -->
+    <canvas id="nexus-canvas" class="fixed inset-0 z-0 w-full h-full pointer-events-none opacity-40"></canvas>
+    
+    <!-- NAVIGATION -->
+    <nav class="sticky top-0 z-50 glass-panel border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 py-3 flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0">
+            <!-- Logo Section -->
+            <div class="flex items-center gap-3 cursor-pointer group" onclick="window.scrollTo(0,0)">
+                <!-- Font-Based Logo since no image is available -->
+                <div class="w-12 h-12 bg-slate-900 flex items-center justify-center rounded-sm">
+                    <span class="text-[#D4AF37] font-black serif text-xl">A</span>
+                </div>
+                
+                <div class="flex flex-col text-left border-l border-slate-300 pl-4">
+                    <span class="text-xl font-black tracking-[0.1em] text-slate-900 serif leading-none">AGSS LEGAL</span>
+                    <span class="text-[9px] font-bold text-[#8a6d1f] tracking-[0.25em] uppercase mt-1">
+                        Consultancy L.L.C - S.P.C
+                    </span>
+                </div>
+            </div>
+            
+            <!-- Menu -->
+            <div class="flex flex-wrap justify-center gap-6 text-[10px] uppercase tracking-[0.15em]">
+                <a href="#operational-precision" class="nav-link">Operations</a>
+                <a href="#ecosystem" class="nav-link">Expertise</a>
+                <a href="#team" class="nav-link">Leadership</a>
+                <a href="#pricing" class="nav-link">Fees</a>
+                <a href="#ai-suite" class="nav-link text-[#D4AF37]"><i class="fa-solid fa-microchip mr-1"></i> AI Suite</a>
+                <a href="#insights" class="nav-link">Insights</a>
+                <a href="#contact" class="bg-[#D4AF37] text-[#020617] px-5 py-2 rounded hover:bg-[#020617] hover:text-[#D4AF37] transition shadow-lg font-bold">Consult</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative py-20 lg:py-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <!-- Text Content -->
+            <div class="text-center lg:text-left reveal-on-scroll">
+                <div class="inline-flex items-center px-3 py-1 mb-6 border border-[#D4AF37]/40 rounded-full bg-[#D4AF37]/10">
+                    <span class="w-1.5 h-1.5 bg-[#D4AF37] rounded-full mr-2"></span>
+                    <span class="text-[#8a6d1f] font-bold tracking-[0.2em] uppercase text-[9px]">UAE Headquarters • Dubai</span>
+                </div>
+                
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight text-slate-900 drop-shadow-sm">
+                    The Strategic Partner for <br><span class="gold-text">Corporate Excellence</span>
+                </h1>
+                
+                <p class="text-lg text-slate-600 mb-10 font-light leading-relaxed max-w-xl mx-auto lg:mx-0">
+                    AGSS LEGAL CONSULTANCY is your single-source partner for Legal Advisory, HR Consultancy, Government Liaison, and end-to-end Corporate Solutions. We bridge ambition with governance.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="bg-[#D4AF37] text-[#020617] px-8 py-4 rounded shadow-xl hover:shadow-2xl hover:-translate-y-1 transition font-bold tracking-[0.15em] uppercase text-xs flex items-center justify-center group hover:bg-white hover:text-[#020617] border hover:border-[#D4AF37]">
+                        Start Consultation <i class="fa-solid fa-arrow-right ml-3 text-[#020617] group-hover:text-[#D4AF37] transition"></i>
+                    </button>
+                    <button onclick="document.getElementById('ecosystem').scrollIntoView()" class="bg-white border border-slate-300 text-slate-700 px-8 py-4 rounded shadow-sm hover:border-[#D4AF37] hover:text-[#D4AF37] transition font-bold tracking-[0.15em] uppercase text-xs">
+                        View Services
+                    </button>
+                </div>
+
+                <!-- Trust Badges -->
+                <div class="mt-12 flex items-center justify-center lg:justify-start gap-6 opacity-60 grayscale hover:grayscale-0 transition duration-500">
+                     <!-- Using FontAwesome as placeholders for partners -->
+                    <i class="fa-solid fa-building-columns text-2xl" title="Government Liaison"></i>
+                    <i class="fa-solid fa-scale-unbalanced-flip text-2xl" title="Legal Courts"></i>
+                    <i class="fa-solid fa-globe text-2xl" title="International Law"></i>
+                    <i class="fa-solid fa-landmark text-2xl" title="Banking & Finance"></i>
+                </div>
+            </div>
+
+            <!-- Visual Content -->
+            <div class="relative reveal-on-scroll delay-100 hidden md:block">
+                <!-- Stock Image Replacement -->
+                <div class="relative z-10 transform hover:scale-[1.02] transition duration-700">
+                    <img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="AGSS Digital Interface" class="rounded-2xl shadow-2xl border border-slate-200 bg-white p-2 object-cover h-[500px] w-full">
+                </div>
+                <!-- Decorative Elements -->
+                <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-[#D4AF37] opacity-10 rounded-full blur-3xl"></div>
+                <div class="absolute -top-10 -left-10 w-48 h-48 bg-[#020617] opacity-5 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OPERATIONAL PRECISION -->
+    <section id="operational-precision" class="py-24 px-6 bg-white relative">
+        <div class="absolute inset-0 bg-grid-pattern opacity-50"></div>
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Core Capabilities</span>
+                <h2 class="text-4xl text-slate-900 mt-3 mb-4">Operational Precision</h2>
+                <div class="w-20 h-1 bg-[#D4AF37] mx-auto mb-4"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">Delivering excellence across every vertical of your business infrastructure.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-file-shield text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Regulatory Compliance</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Fully licensed consultancy adhering to the latest UAE Federal Decree-Laws. We ensure your business is audit-ready and compliant with AML, ESR, and UBO regulations.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-bolt text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Speed & Efficiency</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Expedited government visa and licensing processes through our direct VIP channels with DED and MOHRE. Minimize downtime, maximize operational readiness.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-100">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-user-shield text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Total Confidentiality</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Strict non-disclosure agreements (NDAs) and advanced protocols shield your sensitive corporate maneuvers. We prioritize shareholder anonymity and secure IP handling.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-gavel text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Strategic Litigation</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Expert representation in Commercial, Civil, Labor, Real Estate, Family, Criminal, and Rental disputes. Specialists in Enforcement, Appeals, and Cassation.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-users-gear text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Workforce Architecture</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">Comprehensive HR frameworks, from precision talent acquisition to drafting watertight MOHRE-compliant contracts. We design scalable organizational structures.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-100">
+                    <div class="w-12 h-12 bg-[#D4AF37]/10 rounded-lg flex items-center justify-center mb-6 text-[#D4AF37]">
+                        <i class="fa-solid fa-building-columns text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 serif">Corporate Governance</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed">End-to-end lifecycle management. We handle complex business setups, restructuring, and liquidations for Mainland and Free Zone companies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRIDGING AMBITION & GOVERNANCE -->
+    <section class="py-20 px-6 max-w-5xl mx-auto text-center reveal-on-scroll">
+        <div class="glass-panel p-12 rounded-2xl border border-slate-200 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#D4AF37] to-transparent"></div>
+            
+            <h2 class="text-3xl font-bold text-slate-900 mb-6 serif">Bridging Ambition & Governance</h2>
+            <p class="text-slate-600 leading-loose text-lg font-light max-w-3xl mx-auto">
+                AGSS LEGAL acts as the critical link for investors entering the UAE market. We don't just process paperwork; we provide the <span class="text-[#020617] font-semibold border-b border-[#D4AF37]">strategic legal, human resources, and corporate frameworks</span> necessary to operate confidently and compliantly.
+            </p>
+        </div>
+    </section>
+
+    <!-- VISION & GOAL (UPDATED COLOR SCHEME) -->
+    <section class="py-24 px-6 bg-white text-slate-900 relative overflow-hidden border-y border-slate-200">
+        <!-- Background Decor (Light Theme) -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-60"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#D4AF37] opacity-5 rounded-full blur-[120px]"></div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 relative z-10">
+            <!-- Vision Block -->
+            <div class="p-10 md:p-14 bg-slate-50 border border-slate-200 rounded-xl hover:border-[#D4AF37] hover:shadow-xl transition duration-500 reveal-on-scroll group">
+                <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] group-hover:border-[#D4AF37] transition duration-500 shadow-sm">
+                    <i class="fa-solid fa-eye text-[#D4AF37] text-2xl group-hover:text-white transition"></i>
+                </div>
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-[10px] mb-3 block">The Blueprint</span>
+                <h3 class="text-3xl font-bold serif mb-6 text-slate-900 group-hover:text-[#D4AF37] transition">Our Vision</h3>
+                <p class="text-slate-500 leading-relaxed font-light text-sm md:text-base">
+                    To be the definitive architect of corporate excellence in the MENA region. We envision a business landscape where legal precision meets strategic foresight, empowering enterprises to navigate regulatory complexity with absolute confidence. We strive to set the benchmark for integrity, innovation, and client-centric legal mastery.
+                </p>
+            </div>
+
+            <!-- Goal Block -->
+            <div class="p-10 md:p-14 bg-slate-50 border border-slate-200 rounded-xl hover:border-[#D4AF37] hover:shadow-xl transition duration-500 reveal-on-scroll delay-100 group">
+                <div class="w-14 h-14 bg-white border border-slate-200 rounded-xl flex items-center justify-center mb-8 group-hover:bg-[#D4AF37] group-hover:border-[#D4AF37] transition duration-500 shadow-sm">
+                    <i class="fa-solid fa-bullseye text-[#D4AF37] text-2xl group-hover:text-white transition"></i>
+                </div>
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-[10px] mb-3 block">The Mission</span>
+                <h3 class="text-3xl font-bold serif mb-6 text-slate-900 group-hover:text-[#D4AF37] transition">Our Goal</h3>
+                <p class="text-slate-500 leading-relaxed font-light text-sm md:text-base">
+                    To redefine the consultancy standard by delivering 100% compliant, commercially viable, and future-proof solutions. Our goal is to engineer the structural foundations that allow our clients to scale rapidly while safeguarding their corporate legacy. We measure our success solely by the sustainability and growth of the businesses we protect.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES ECOSYSTEM -->
+    <section id="ecosystem" class="py-24 px-6 bg-slate-50 relative">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-12 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Our Expertise</span>
+                <h2 class="text-4xl text-slate-900 mt-2 serif">Integrated Service Ecosystem</h2>
+                <p class="text-slate-500 mt-4 text-sm">Select a pillar below to explore our specialized capabilities.</p>
+            </div>
+            
+            <!-- TABS -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12 reveal-on-scroll">
+                <button onclick="switchService('legal', this)" id="btn-legal" class="tab-btn active px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-[#D4AF37] border border-[#020617] transition hover:scale-105">⚖️ Legal Advisory</button>
+                <button onclick="switchService('litigation', this)" id="btn-litigation" class="tab-btn px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-slate-500 border border-slate-300 hover:text-slate-900 hover:border-slate-900 transition hover:scale-105">🏛️ Litigation</button>
+                <button onclick="switchService('strategy', this)" id="btn-strategy" class="tab-btn px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-slate-500 border border-slate-300 hover:text-slate-900 hover:border-slate-900 transition hover:scale-105">🛡️ Strategic Advisory</button>
+                <button onclick="switchService('hr', this)" id="btn-hr" class="tab-btn px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-slate-500 border border-slate-300 hover:text-slate-900 hover:border-slate-900 transition hover:scale-105">👥 HR Consultancy</button>
+                <button onclick="switchService('pro', this)" id="btn-pro" class="tab-btn px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-slate-500 border border-slate-300 hover:text-slate-900 hover:border-slate-900 transition hover:scale-105">🏛️ PR & Govt</button>
+                <button onclick="switchService('corp', this)" id="btn-corp" class="tab-btn px-6 py-3 rounded-md text-xs font-bold tracking-widest uppercase text-slate-500 border border-slate-300 hover:text-slate-900 hover:border-slate-900 transition hover:scale-105">🏢 Corporate</button>
+            </div>
+
+            <!-- CONTENT AREA -->
+            <div id="service-content-area" class="bg-white p-10 md:p-14 rounded-xl shadow-xl min-h-[400px] reveal-on-scroll border border-slate-100">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING & FEES -->
+    <section id="pricing" class="py-24 px-6 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Transparency First</span>
+                <h2 class="text-4xl text-slate-900 mt-2 serif">Strategic Fee Structures</h2>
+                <p class="text-slate-500 mt-4 text-sm max-w-xl mx-auto">Clear, fixed-fee pricing models designed for corporate budgeting. No hidden costs, just professional value.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Card 1: Expert Advisory -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Expert Advisory</h3>
+                        <i class="fa-solid fa-comments text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Immediate clarity for urgent legal/corporate queries.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">30-Min Rapid Advice</span>
+                            <span class="font-bold text-[#020617]">AED 300</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">1-Hour Deep Dive</span>
+                            <span class="font-bold text-[#020617]">AED 500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Written Legal Opinion</span>
+                            <span class="font-bold text-[#020617]">AED 3,500</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Book Session</button>
+                </div>
+
+                <!-- Card 2: Business Setup -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Business Setup</h3>
+                        <i class="fa-solid fa-rocket text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Formation & restructuring services (Service Fees).</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">License Renewal Assist</span>
+                            <span class="font-bold text-[#020617]">AED 2,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">New Company Formation</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Company Liquidation</span>
+                            <span class="font-bold text-[#020617]">AED 10,000</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Start Setup</button>
+                </div>
+
+                <!-- Card 3: Litigation & Disputes -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Litigation & Disputes</h3>
+                        <i class="fa-solid fa-gavel text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Strategic representation for commercial disputes.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Legal Notice Drafting</span>
+                            <span class="font-bold text-[#020617]">AED 2,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Amicable Settlement</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Case Registration</span>
+                            <span class="font-bold text-[#020617]">Custom Quote</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Discuss Case</button>
+                </div>
+
+                <!-- Card 4: Contracts & HR -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Contracts & HR</h3>
+                        <i class="fa-solid fa-file-signature text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Watertight drafting protecting your interests.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Standard Contract Draft</span>
+                            <span class="font-bold text-[#020617]">AED 1,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Complex Agreement (SPA)</span>
+                            <span class="font-bold text-[#020617]">AED 3,500+</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">HR Policy Manual</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Order Draft</button>
+                </div>
+
+                <!-- Card 5: PRO & Visas -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">PRO & Visas</h3>
+                        <i class="fa-solid fa-passport text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Government liaison and residency solutions.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Employment Visa Process</span>
+                            <span class="font-bold text-[#020617]">AED 1,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Golden Visa (VIP)</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Family Sponsorship</span>
+                            <span class="font-bold text-[#020617]">AED 2,000</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Apply Now</button>
+                </div>
+
+                <!-- Card 6: Regulatory & Compliance (NEW) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Regulatory & Compliance</h3>
+                        <i class="fa-solid fa-clipboard-check text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Governance audits and risk management reports.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Compliance Audit (AML)</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Risk Management Report</span>
+                            <span class="font-bold text-[#020617]">AED 3,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Corp. Policy Framework</span>
+                            <span class="font-bold text-[#020617]">Custom</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Audit Now</button>
+                </div>
+
+                <!-- Card 7: Real Estate & Construction (NEW) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Real Estate & Property</h3>
+                        <i class="fa-solid fa-city text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Property disputes, SPA review, and FIDIC advisory.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">SPA Review & Due Diligence</span>
+                            <span class="font-bold text-[#020617]">AED 2,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Rental Dispute (RDC) Filing</span>
+                            <span class="font-bold text-[#020617]">AED 3,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">FIDIC Contract Advisory</span>
+                            <span class="font-bold text-[#020617]">Custom</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Get Advice</button>
+                </div>
+
+                <!-- Card 8: Debt Recovery (NEW) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Debt Recovery</h3>
+                        <i class="fa-solid fa-money-bill-transfer text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Fast-track execution and cheque recovery solutions.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Bounced Cheque Complaint</span>
+                            <span class="font-bold text-[#020617]">AED 2,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Civil Payment Order</span>
+                            <span class="font-bold text-[#020617]">AED 4,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Execution File Opening</span>
+                            <span class="font-bold text-[#020617]">AED 3,000</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Recover Funds</button>
+                </div>
+
+                <!-- Card 9: Monthly Retainers -->
+                <div class="service-card p-8 rounded-xl border-[#D4AF37] shadow-lg transform -translate-y-2 reveal-on-scroll delay-100">
+                    <div class="absolute top-0 right-0 bg-[#D4AF37] text-white text-[9px] font-bold px-3 py-1 uppercase">Best Value</div>
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Monthly Retainers</h3>
+                        <i class="fa-solid fa-crown text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Ongoing legal & HR support packages.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Basic (5 hrs/mo)</span>
+                            <span class="font-bold text-[#020617]">AED 3,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Standard (15 hrs/mo)</span>
+                            <span class="font-bold text-[#020617]">AED 8,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Premium (Unlimited)</span>
+                            <span class="font-bold text-[#020617]">Custom</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-[#D4AF37] text-[#020617] py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-white border border-transparent hover:border-[#D4AF37] transition uppercase">View Details</button>
+                </div>
+
+                <!-- Card 10: Corporate Tax & VAT (ADDED) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Tax & Accounting</h3>
+                        <i class="fa-solid fa-calculator text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">FTA compliance, registration, and tax planning.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">VAT Registration</span>
+                            <span class="font-bold text-[#020617]">AED 1,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Corp. Tax Registration</span>
+                            <span class="font-bold text-[#020617]">AED 1,500</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Quarterly Tax Filing</span>
+                            <span class="font-bold text-[#020617]">AED 2,000</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">File Taxes</button>
+                </div>
+
+                <!-- Card 11: Wills & Succession (ADDED) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Wills & Succession</h3>
+                        <i class="fa-solid fa-scroll text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Asset protection for expats and UAE nationals.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Notary Public Will</span>
+                            <span class="font-bold text-[#020617]">AED 3,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">DIFC Will Drafting</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Succession Planning</span>
+                            <span class="font-bold text-[#020617]">Custom</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Secure Assets</button>
+                </div>
+
+                <!-- Card 12: IP & Trademark (ADDED) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">IP & Trademark</h3>
+                        <i class="fa-solid fa-copyright text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Protecting your brand identity and intellectual property.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Trademark Registration</span>
+                            <span class="font-bold text-[#020617]">AED 4,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">IP Infringement Notice</span>
+                            <span class="font-bold text-[#020617]">AED 2,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Brand Monitoring</span>
+                            <span class="font-bold text-[#020617]">Retainer</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Protect Brand</button>
+                </div>
+
+                <!-- Card 13: Arbitration (ADDED) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Arbitration</h3>
+                        <i class="fa-solid fa-scale-balanced text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">DIAC/ADGM dispute resolution for high-value cases.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Notice of Arbitration</span>
+                            <span class="font-bold text-[#020617]">AED 10,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Tribunal Secretary</span>
+                            <span class="font-bold text-[#020617]">Custom</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Full Representation</span>
+                            <span class="font-bold text-[#020617]">Hourly/%</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Start Arbitration</button>
+                </div>
+
+                <!-- Card 14: Criminal Defense (ADDED) -->
+                <div class="service-card p-8 rounded-xl reveal-on-scroll delay-75">
+                    <div class="flex justify-between items-start mb-6">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Criminal Defense</h3>
+                        <i class="fa-solid fa-handcuffs text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-6">Representation in police stations and penal courts.</p>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Police Station Visit</span>
+                            <span class="font-bold text-[#020617]">AED 3,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Bail Application</span>
+                            <span class="font-bold text-[#020617]">AED 5,000</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Full Case Defense</span>
+                            <span class="font-bold text-[#020617]">From 20k</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-slate-100 text-slate-700 py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-[#D4AF37] hover:text-white transition uppercase">Urgent Help</button>
+                </div>
+
+                <!-- Card 15: Yearly Strategic Retainer (ADDED & RE-STYLED) -->
+                <div class="service-card p-8 rounded-xl bg-gradient-to-br from-white to-slate-50 border-2 border-[#D4AF37] shadow-2xl transform -translate-y-2 reveal-on-scroll delay-100 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[#D4AF37]/5 pointer-events-none"></div>
+                    <div class="absolute top-0 right-0 bg-[#D4AF37] text-white text-[9px] font-bold px-3 py-1 uppercase">Elite Tier</div>
+                    <div class="flex justify-between items-start mb-6 relative z-10">
+                        <h3 class="text-xl text-slate-900 font-bold serif">Annual Strategic Retainer</h3>
+                        <i class="fa-solid fa-infinity text-[#D4AF37] text-xl"></i>
+                    </div>
+                    <p class="text-xs text-slate-500 mb-6 relative z-10">Full-spectrum legal coverage for the entire fiscal year.</p>
+                    <div class="space-y-4 mb-8 relative z-10">
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Unlimited Consultation</span>
+                            <span class="font-bold text-[#020617]">Included</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Priority Contract Review</span>
+                            <span class="font-bold text-[#020617]">24h Turnaround</span>
+                        </div>
+                        <div class="flex justify-between text-sm border-b border-dashed border-slate-200 pb-2">
+                            <span class="text-slate-600">Dedicated Senior Partner</span>
+                            <span class="font-bold text-[#020617]">24/7 Access</span>
+                        </div>
+                    </div>
+                    <button onclick="document.getElementById('contact').scrollIntoView()" class="w-full bg-[#D4AF37] text-[#020617] py-3 rounded text-[10px] font-bold tracking-[0.2em] hover:bg-slate-900 hover:text-white transition uppercase relative z-10">Request Proposal</button>
+                </div>
+            </div>
+            
+            <!-- Secure Global Transactions Block -->
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-8 flex flex-col md:flex-row items-center justify-between reveal-on-scroll">
+                <div class="mb-6 md:mb-0">
+                    <h4 class="text-slate-900 font-bold serif text-lg mb-2">Secure Global Transactions</h4>
+                    <p class="text-xs text-slate-500 max-w-lg">We accept all major currencies via encrypted gateways. We offer flexible payment terms and installment plans for long-term corporate retainers.</p>
+                    <div class="flex gap-4 mt-3">
+                        <span class="text-[10px] uppercase tracking-widest bg-white border border-slate-200 px-3 py-1 rounded text-slate-600 font-bold"><i class="fa-solid fa-lock mr-2 text-[#D4AF37]"></i> 256-Bit SSL</span>
+                        <span class="text-[10px] uppercase tracking-widest bg-white border border-slate-200 px-3 py-1 rounded text-slate-600 font-bold"><i class="fa-solid fa-file-invoice-dollar mr-2 text-[#D4AF37]"></i> VAT Compliant</span>
+                    </div>
+                </div>
+                <!-- Payment Icons -->
+                <div class="flex justify-center gap-6 opacity-60 grayscale hover:grayscale-0 transition duration-500">
+                    <i class="fa-brands fa-cc-visa text-3xl text-slate-600"></i>
+                    <i class="fa-brands fa-cc-mastercard text-3xl text-slate-600"></i>
+                    <i class="fa-brands fa-cc-apple-pay text-3xl text-slate-600"></i>
+                    <i class="fa-solid fa-building-columns text-3xl text-slate-600" title="Wire"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI SUITE -->
+    <section id="ai-suite" class="py-20 px-6 bg-slate-50 relative overflow-hidden border-t border-slate-200">
+        <!-- Light Pattern BG -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-50"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">24/7 Digital Counsel</span>
+                <h2 class="text-4xl mt-3 serif text-slate-900">AGSS Intelligent Legal Suite</h2>
+                <p class="text-slate-500 mt-4 font-light">Powered by Advanced AI. Instant answers for preliminary legal queries, document drafting, and strategic analysis.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- AI Tool 1 -->
+                <div class="bg-white border border-slate-200 p-6 rounded-xl hover:bg-[#D4AF37] hover:text-[#020617] transition cursor-pointer group text-center shadow-sm hover:shadow-lg" onclick="openAIModal('advisor', 'Legal Advisor')">
+                    <i class="fa-solid fa-scale-balanced text-2xl mb-3 text-[#D4AF37] group-hover:text-[#020617] transition"></i>
+                    <h3 class="font-bold text-sm">Legal Advisor</h3>
+                    <p class="text-[10px] text-slate-500 group-hover:text-[#020617]/80 mt-1 transition">General Legal Q&A</p>
+                </div>
+                <!-- AI Tool 2 -->
+                <div class="bg-white border border-slate-200 p-6 rounded-xl hover:bg-[#D4AF37] hover:text-[#020617] transition cursor-pointer group text-center shadow-sm hover:shadow-lg" onclick="openAIModal('swot', 'SWOT Analysis')">
+                    <i class="fa-solid fa-chart-pie text-2xl mb-3 text-[#D4AF37] group-hover:text-[#020617] transition"></i>
+                    <h3 class="font-bold text-sm">SWOT Engine</h3>
+                    <p class="text-[10px] text-slate-500 group-hover:text-[#020617]/80 mt-1 transition">Business Analysis</p>
+                </div>
+                <!-- AI Tool 3 -->
+                <div class="bg-white border border-slate-200 p-6 rounded-xl hover:bg-[#D4AF37] hover:text-[#020617] transition cursor-pointer group text-center shadow-sm hover:shadow-lg" onclick="openAIModal('letter', 'Letter Drafter')">
+                    <i class="fa-solid fa-pen-nib text-2xl mb-3 text-[#D4AF37] group-hover:text-[#020617] transition"></i>
+                    <h3 class="font-bold text-sm">Letter Drafter</h3>
+                    <p class="text-[10px] text-slate-500 group-hover:text-[#020617]/80 mt-1 transition">Formal Comms</p>
+                </div>
+                <!-- AI Tool 4 -->
+                <div class="bg-white border border-slate-200 p-6 rounded-xl hover:bg-[#D4AF37] hover:text-[#020617] transition cursor-pointer group text-center shadow-sm hover:shadow-lg" onclick="openAIModal('name', 'Name Gen')">
+                    <i class="fa-solid fa-lightbulb text-2xl mb-3 text-[#D4AF37] group-hover:text-[#020617] transition"></i>
+                    <h3 class="font-bold text-sm">Name Gen</h3>
+                    <p class="text-[10px] text-slate-500 group-hover:text-[#020617]/80 mt-1 transition">Brand Ideas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PERFORMANCE & CHARTS -->
+    <section class="py-24 px-6 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Why AGSS Legal</span>
+                <h2 class="text-4xl text-slate-900 mt-2 mb-6 serif">The Strategic Advantage</h2>
+                <p class="text-slate-600 mb-8 leading-relaxed">
+                    In a saturated market, we differentiate through tangible performance metrics. We don't just claim excellence; we engineer it into our processes.
+                </p>
+                
+                <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200 mb-6">
+                    <h4 class="font-bold text-slate-900 mb-4 flex items-center"><span class="text-2xl mr-3 text-[#D4AF37]">⚖️</span> Client Decision Factors</h4>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-[#D4AF37] mr-3"></i> Deep understanding of UAE federal and local regulations</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-[#D4AF37] mr-3"></i> Experience across corporate, commercial, labour, and litigation</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-[#D4AF37] mr-3"></i> Strong drafting and negotiation capabilities</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-[#D4AF37] mr-3"></i> Fast, reliable, and business-driven legal solutions</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2 bg-white p-8 rounded-xl shadow-xl border border-slate-100">
+                <h3 class="font-bold text-slate-900 mb-4 text-center text-sm uppercase tracking-widest">Performance Benchmark Index</h3>
+                <p class="text-center text-[10px] text-slate-400 mb-4">AGSS Legal vs. Generic Market Average</p>
+                <div class="chart-container">
+                    <canvas id="advantageChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: DATA-DRIVEN INSIGHTS / MARKET INTELLIGENCE -->
+    <section class="py-24 px-6 bg-white relative border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Data-Driven Insights</span>
+                <h2 class="text-4xl text-slate-900 mt-2 serif">Strategic Market Intelligence</h2>
+                <p class="text-slate-500 mt-4 text-sm max-w-2xl mx-auto font-light leading-relaxed">
+                    We analyze market currents to position your business ahead of the curve. Our portfolio diversity and content strategy reflect real-time economic shifts in the UAE.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- CHART 1: Sector Portfolio -->
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 reveal-on-scroll">
+                    <div class="flex justify-between items-end mb-6 border-b border-slate-200 pb-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 serif">Sector Portfolio</h3>
+                            <p class="text-[10px] text-slate-400 uppercase tracking-wider mt-1">Client distribution by industry vertical</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-2xl font-bold text-[#D4AF37] serif">Top: Trading</span>
+                            <span class="text-[10px] bg-green-100 text-green-700 px-2 py-1 rounded font-bold uppercase tracking-wide"><i class="fa-solid fa-arrow-trend-up mr-1"></i> +15% YoY</span>
+                        </div>
+                    </div>
+                    <div class="chart-container h-64">
+                        <canvas id="sectorChart"></canvas>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-xs text-slate-500">Dominant Sector: <span class="font-bold text-slate-900">General Trading</span></p>
+                    </div>
+                </div>
+
+                <!-- CHART 2: Intelligence Index -->
+                <div class="bg-slate-50 p-8 rounded-xl border border-slate-200 reveal-on-scroll delay-100">
+                    <div class="flex justify-between items-end mb-6 border-b border-slate-200 pb-4">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900 serif">Intelligence Index</h3>
+                            <p class="text-[10px] text-slate-400 uppercase tracking-wider mt-1">High-velocity search intent & query volume</p>
+                        </div>
+                        <div class="text-right">
+                            <span class="block text-2xl font-bold text-[#D4AF37] serif">Corp Tax</span>
+                            <span class="text-[10px] bg-red-100 text-red-700 px-2 py-1 rounded font-bold uppercase tracking-wide"><i class="fa-solid fa-circle-exclamation mr-1"></i> Critical Priority</span>
+                        </div>
+                    </div>
+                    <div class="chart-container h-64">
+                        <canvas id="intelligenceChart"></canvas>
+                    </div>
+                    <div class="mt-6 text-center">
+                        <p class="text-xs text-slate-500">Top Query: <span class="font-bold text-slate-900">Corporate Tax Compliance</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- INSIGHTS LIBRARY (FULL LIST) -->
+    <section id="insights" class="py-24 px-6 bg-white relative border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-slate-200 pb-8">
+                <div>
+                    <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Knowledge Capital</span>
+                    <h2 class="text-4xl text-slate-900 mt-2 serif">AGSS Strategic Intelligence</h2>
+                    <p class="text-slate-500 mt-4 text-sm font-light">Curated briefings on UAE regulatory shifts, economic policy, and corporate maneuvering.</p>
+                </div>
+                <div class="mt-6 md:mt-0 relative">
+                    <i class="fa-solid fa-search absolute left-3 top-3 text-slate-400"></i>
+                    <input type="text" id="topicSearch" placeholder="Search Intelligence..." class="pl-10 pr-4 py-2 border border-slate-300 rounded-full text-sm w-64 focus:outline-none focus:border-[#D4AF37]">
+                </div>
+            </div>
+
+            <div id="blog-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP / TEAM SECTION (UPDATED) -->
+    <section id="team" class="py-24 px-6 bg-slate-50 border-t border-slate-200 relative overflow-hidden">
+        <!-- Background Decor -->
+        <div class="absolute top-0 left-0 w-full h-full bg-grid-pattern opacity-30 pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">The Architects</span>
+                <h2 class="text-4xl text-slate-900 mt-2 serif">Executive Leadership</h2>
+                <div class="w-20 h-1 bg-[#D4AF37] mx-auto mt-4 mb-4"></div>
+                <p class="text-slate-500 mt-4 text-sm max-w-2xl mx-auto font-light leading-relaxed">
+                    A coalition of senior legal strategists, former government officials, and corporate governance experts dedicated to your success.
+                </p>
+            </div>
+
+            <!-- TIER 1: PARTNERS (Ayman & Sudheer) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-20">
+                <!-- Ayman Galal -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-xl relative overflow-hidden group hover:-translate-y-2 transition duration-500">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-[#D4AF37]"></div>
+                    <div class="flex flex-col md:flex-row gap-6 items-center md:items-start">
+                        <div class="w-24 h-24 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] text-2xl font-serif font-bold shadow-lg shrink-0">AG</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 serif">Ayman Galal</h3>
+                            <p class="text-[#D4AF37] text-xs font-bold uppercase tracking-widest mb-4">Head of Legal Department • Managing Partner</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                A seasoned legal strategist with over two decades of experience in UAE commercial law. Ayman architects complex litigation strategies and oversees high-stakes corporate restructuring. His deep understanding of the UAE judicial system ensures robust legal frameworks for our clients, from multinational mergers to dispute resolution.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sudheer -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-xl relative overflow-hidden group hover:-translate-y-2 transition duration-500">
+                    <div class="absolute top-0 left-0 w-1 h-full bg-[#D4AF37]"></div>
+                    <div class="flex flex-col md:flex-row gap-6 items-center md:items-start">
+                        <div class="w-24 h-24 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] text-2xl font-serif font-bold shadow-lg shrink-0">S</div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-900 serif">Sudheer</h3>
+                            <p class="text-[#D4AF37] text-xs font-bold uppercase tracking-widest mb-4">Head of Sales • Partner</p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                The driving force behind AGSS's market expansion. Sudheer combines strategic business acumen with deep industry relationships across the GCC. He leads the firm's growth initiatives, fostering long-term partnerships with key stakeholders and ensuring that our legal solutions align perfectly with client commercial objectives.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 2: LEGAL COUNSEL -->
+            <div class="mb-16">
+                <h3 class="text-xl serif text-slate-900 mb-8 pl-4 border-l-4 border-[#D4AF37] flex items-center">
+                    Legal Counsel & Advisory
+                    <span class="ml-4 h-px bg-slate-200 flex-grow"></span>
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Marwan Negm -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 hover:border-[#D4AF37] transition group">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 font-bold">MN</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Marwan Negm</h4>
+                                <span class="text-[10px] text-[#D4AF37] uppercase font-bold">Legal Consultant</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Specializing in civil and commercial litigation, Marwan provides precise legal counsel on contract negotiation and regulatory compliance. His expertise helps clients navigate the nuances of UAE courts with confidence.
+                        </p>
+                    </div>
+
+                    <!-- Tanima -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 hover:border-[#D4AF37] transition group">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 font-bold">T</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Tanima</h4>
+                                <span class="text-[10px] text-[#D4AF37] uppercase font-bold">Legal Associate</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Focused on corporate governance and labor law compliance. Tanima excels in drafting complex agreements and conducting thorough legal research to support high-level case strategies.
+                        </p>
+                    </div>
+
+                    <!-- Afshana -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 hover:border-[#D4AF37] transition group">
+                        <div class="flex items-center gap-4 mb-4">
+                            <div class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-slate-400 font-bold">A</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">Afshana</h4>
+                                <span class="text-[10px] text-[#D4AF37] uppercase font-bold">Legal Associate</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Dedicated to efficient case management and client liaison. Afshana specializes in procedural documentation and court compliance, ensuring the seamless execution of all legal filings.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TIER 3: BUSINESS GROWTH TEAM -->
+            <div>
+                <h3 class="text-xl serif text-slate-900 mb-8 pl-4 border-l-4 border-[#D4AF37] flex items-center">
+                    Business Growth Team
+                    <span class="ml-4 h-px bg-slate-200 flex-grow"></span>
+                </h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- Agita -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 text-center hover:shadow-lg transition hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center text-slate-300 font-bold mx-auto mb-4 text-xl">A</div>
+                        <h4 class="font-bold text-slate-900 text-sm">Agita</h4>
+                        <p class="text-[9px] text-[#D4AF37] uppercase font-bold mb-3">Sales Executive</p>
+                        <p class="text-[10px] text-slate-400">Expert in client onboarding and corporate service packages.</p>
+                    </div>
+
+                    <!-- Surya -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 text-center hover:shadow-lg transition hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center text-slate-300 font-bold mx-auto mb-4 text-xl">S</div>
+                        <h4 class="font-bold text-slate-900 text-sm">Surya</h4>
+                        <p class="text-[9px] text-[#D4AF37] uppercase font-bold mb-3">Sales Executive</p>
+                        <p class="text-[10px] text-slate-400">Specialist in SME business setup solutions and licensing.</p>
+                    </div>
+
+                    <!-- Zulkarnain -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 text-center hover:shadow-lg transition hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center text-slate-300 font-bold mx-auto mb-4 text-xl">Z</div>
+                        <h4 class="font-bold text-slate-900 text-sm">Zulkarnain</h4>
+                        <p class="text-[9px] text-[#D4AF37] uppercase font-bold mb-3">Sales Executive</p>
+                        <p class="text-[10px] text-slate-400">Focuses on strategic partnerships and client relations.</p>
+                    </div>
+
+                    <!-- Hamza -->
+                    <div class="bg-white p-6 rounded-lg border border-slate-200 text-center hover:shadow-lg transition hover:-translate-y-1">
+                        <div class="w-16 h-16 bg-slate-50 rounded-full flex items-center justify-center text-slate-300 font-bold mx-auto mb-4 text-xl">H</div>
+                        <h4 class="font-bold text-slate-900 text-sm">Hamza</h4>
+                        <p class="text-[9px] text-[#D4AF37] uppercase font-bold mb-3">Sales Executive</p>
+                        <p class="text-[10px] text-slate-400">Advisor on government liaison services and PRO solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT ENDORSEMENTS (NEW) -->
+    <section class="py-24 px-6 bg-slate-50 relative border-t border-slate-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Client Endorsements</span>
+                <h2 class="text-4xl text-slate-900 mt-2 serif">Trusted by Industry Leaders</h2>
+                <div class="w-20 h-1 bg-[#D4AF37] mx-auto mt-4 mb-4"></div>
+                <p class="text-slate-500 mt-4 text-sm max-w-2xl mx-auto font-light">
+                    We don't just advise; we partner. Hear from the executives and founders who have secured their legacy with AGSS LEGAL.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"Navigating the new Corporate Tax laws was daunting for our multi-entity structure. AGSS didn't just ensure compliance; they restructured our holdings to optimize tax efficiency legally. Their strategic depth is unmatched in Dubai."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">AS</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">Ahmed Al-Suwaidi</h4>
+                            <p class="text-[10px] text-slate-400">CEO, Al-Suwaidi Holdings</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll delay-75 group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"We needed to scale our tech team rapidly. AGSS handled everything from visa quotas to MOHRE contracts with incredible speed. Their 'Workforce Architecture' service saved us months of administrative lag. Highly recommended."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">JM</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">James Miller</h4>
+                            <p class="text-[10px] text-slate-400">Founder, FinTech Nova</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll delay-100 group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"A complex real estate dispute threatened our project timeline. The litigation team at AGSS provided aggressive, precise representation in Dubai Courts. We secured a favorable judgment faster than anticipated. True professionals."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">RK</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">Ranya Khalil</h4>
+                            <p class="text-[10px] text-slate-400">Director, Urban Developments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"Securing our DHA licensing and facility approvals was seamless with AGSS Legal. Their government liaison team navigated the medical regulations with precision, allowing us to open our clinic two months ahead of schedule."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">DR</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">Dr. Sarah Al-Mansoori</h4>
+                            <p class="text-[10px] text-slate-400">Founder, Vitality Health</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll delay-75 group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"For our cross-border logistics firm, speed is everything. AGSS handled our fleet visa quotas and customs registrations efficiently. Their ongoing corporate support ensures we never face compliance downtimes."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">KP</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">Kevin Patel</h4>
+                            <p class="text-[10px] text-slate-400">MD, Horizon Logistics</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="bg-white p-8 rounded-xl border border-slate-200 shadow-sm hover:shadow-lg transition duration-300 reveal-on-scroll delay-100 group">
+                    <div class="flex items-center gap-1 mb-4 text-[#D4AF37] text-xs">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 italic">"AGSS Legal provided invaluable guidance during our DIFC setup. Their understanding of both the DFSA regulatory environment and local onshore requirements made them the perfect partner for our investment firm."</p>
+                    <div class="flex items-center gap-4 pt-4 border-t border-slate-100">
+                        <div class="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center text-[#D4AF37] font-bold text-xs">EL</div>
+                        <div>
+                            <h4 class="text-slate-900 font-bold text-xs uppercase tracking-wider">Elena Loginova</h4>
+                            <p class="text-[10px] text-slate-400">Partner, Capital Ventures</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOIN AGSS (CAREERS) - UPDATED -->
+    <section class="py-24 px-6 bg-white relative overflow-hidden border-t border-slate-200">
+        <!-- Light Theme Background Elements -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-60"></div>
+        <div class="absolute top-0 right-0 w-96 h-96 bg-[#D4AF37] opacity-5 rounded-full blur-[100px] transform translate-x-1/3 -translate-y-1/3"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-[#1e293b] opacity-5 rounded-full blur-[80px] transform -translate-x-1/3 translate-y-1/3"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10 reveal-on-scroll">
+            <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs mb-4 block">Careers at AGSS</span>
+            <h2 class="text-4xl md:text-5xl font-bold serif mb-8 text-slate-900">Join AGSS</h2>
+            <p class="text-slate-500 text-lg font-light leading-relaxed mb-10 max-w-2xl mx-auto">
+                We are always seeking exceptional legal minds and corporate strategists who thrive in complexity. At <span class="text-slate-900 font-semibold">AGSS Legal</span>, you don't just consult; you define the future of business in the UAE.
+            </p>
+            <button onclick="openCareerModal()" class="inline-block bg-[#D4AF37] text-[#020617] px-10 py-4 rounded shadow-xl hover:shadow-2xl hover:bg-[#020617] hover:text-[#D4AF37] transition duration-300 font-bold tracking-[0.2em] uppercase text-xs transform hover:-translate-y-1">
+                Apply Now
+            </button>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="bg-white text-slate-900 pt-24 pb-24 relative overflow-hidden border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
+            <div>
+                <span class="text-[#D4AF37] font-bold uppercase tracking-[0.3em] text-xs">Priority Access</span>
+                <h2 class="text-4xl font-bold mt-2 mb-6 serif text-slate-900">Initiate Your Consultation</h2>
+                <p class="text-slate-500 mb-8 font-light max-w-md">
+                    Secure your business future with our senior consultants. Select your preferred priority channel below for immediate assistance.
+                </p>
+                
+                <div class="flex flex-col gap-4">
+                    <!-- Official Inquiry (Gold/Amber Theme) -->
+                    <a href="mailto:info@agsslegal.com" class="flex items-center p-4 bg-amber-50/50 border border-amber-200 rounded hover:border-[#D4AF37] hover:bg-amber-50 hover:shadow-md transition group">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center border border-amber-200 mr-4 group-hover:border-[#D4AF37] transition">
+                            <i class="fa-solid fa-envelope text-[#D4AF37]"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase opacity-50 font-bold text-amber-900">Official Inquiry</span>
+                            <span class="font-bold text-[#020617]">info@agsslegal.com</span>
+                        </div>
+                    </a>
+
+                    <!-- Direct Call (Blue Theme) -->
+                    <a href="#" class="flex items-center p-4 bg-blue-50 border border-blue-200 rounded hover:border-blue-400 hover:bg-blue-100 hover:shadow-md transition group">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center border border-blue-200 mr-4 group-hover:border-blue-400 transition">
+                            <i class="fa-solid fa-phone text-blue-600"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase opacity-50 font-bold text-blue-900">Direct Call</span>
+                            <span class="font-bold text-[#020617]">+971 50 000 0000</span>
+                        </div>
+                    </a>
+
+                    <!-- WhatsApp (Green Theme) -->
+                    <a href="https://wa.me/971500000000" target="_blank" class="flex items-center p-4 bg-green-50 border border-green-200 rounded hover:border-green-400 hover:bg-green-100 hover:shadow-md transition group">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center border border-green-200 mr-4 group-hover:border-green-400 transition">
+                            <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xs uppercase opacity-50 font-bold text-green-900">Instant Chat</span>
+                            <span class="font-bold text-[#020617]">WhatsApp Us</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Form -->
+            <form onsubmit="handleConsultationSubmit(event)" class="bg-slate-50 p-10 rounded-2xl border border-slate-200 shadow-xl relative">
+                <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#D4AF37] to-slate-200"></div>
+                <div class="absolute top-0 right-0 bg-[#D4AF37] text-white text-[9px] font-bold px-4 py-1 rounded-bl-lg uppercase tracking-widest">Complimentary Assessment</div>
+                <h3 class="font-bold text-xl mb-6 flex items-center serif text-slate-900">
+                    <i class="fa-solid fa-paper-plane text-[#D4AF37] mr-3"></i> Instant Web Consultation
+                </h3>
+                <div class="space-y-5">
+                    <div>
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-1 block">Full Name</label>
+                        <input id="consult-name" type="text" placeholder="e.g. John Doe" required class="w-full bg-white border border-slate-200 p-4 rounded-lg text-sm focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37] outline-none transition shadow-sm">
+                    </div>
+                    <div>
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-1 block">Mobile Number</label>
+                        <input id="consult-mobile" type="tel" placeholder="+971 50 000 0000" required class="w-full bg-white border border-slate-200 p-4 rounded-lg text-sm focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37] outline-none transition shadow-sm">
+                    </div>
+                    <div>
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-1 block">Service Interest</label>
+                        <select id="consult-service" class="w-full bg-white border border-slate-200 p-4 rounded-lg text-sm focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37] outline-none transition shadow-sm text-slate-600 appearance-none cursor-pointer">
+                            <option value="" disabled selected>Select a Service...</option>
+                            <option>Legal Advisory</option>
+                            <option>Business Setup</option>
+                            <option>HR Consultancy</option>
+                            <option>Dispute Resolution</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-[#D4AF37] text-[#020617] py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-slate-800 hover:text-white transition shadow-lg mt-2 transform hover:scale-[1.01]">Submit Priority Request</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-50 border-t border-slate-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="md:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-8 h-8 bg-slate-900 flex items-center justify-center rounded-sm">
+                            <span class="text-[#D4AF37] font-black serif text-sm">A</span>
+                        </div>
+                        <span class="text-lg font-black text-slate-900 serif tracking-widest">AGSS LEGAL</span>
+                    </div>
+                    <p class="text-slate-500 text-xs leading-relaxed mb-6 font-light">
+                        The premier strategic consultancy for corporate excellence in the UAE. We bridge ambition with governance, delivering precision solutions for a complex world.
+                    </p>
+                </div>
+
+                <!-- Expertise -->
+                <div>
+                    <h4 class="text-slate-900 font-bold serif text-sm mb-6 uppercase tracking-widest">Expertise</h4>
+                    <ul class="space-y-3 text-xs text-slate-500">
+                        <li><a href="#" onclick="switchService('legal', document.getElementById('btn-legal')); document.getElementById('ecosystem').scrollIntoView(); return false;" class="hover:text-[#D4AF37] transition">Legal Advisory</a></li>
+                        <li><a href="#" onclick="switchService('hr', document.getElementById('btn-hr')); document.getElementById('ecosystem').scrollIntoView(); return false;" class="hover:text-[#D4AF37] transition">HR Consultancy</a></li>
+                        <li><a href="#" onclick="switchService('corp', document.getElementById('btn-corp')); document.getElementById('ecosystem').scrollIntoView(); return false;" class="hover:text-[#D4AF37] transition">Corporate Setup</a></li>
+                        <li><a href="#" onclick="switchService('pro', document.getElementById('btn-pro')); document.getElementById('ecosystem').scrollIntoView(); return false;" class="hover:text-[#D4AF37] transition">Government Liaison</a></li>
+                    </ul>
+                </div>
+
+                <!-- Navigation (NEW) -->
+                <div>
+                    <h4 class="text-slate-900 font-bold serif text-sm mb-6 uppercase tracking-widest">Navigation</h4>
+                    <ul class="space-y-3 text-xs text-slate-500">
+                        <li><a href="#pricing" class="hover:text-[#D4AF37] transition">Fee Structures</a></li>
+                        <li><a href="#ai-suite" class="hover:text-[#D4AF37] transition">AI Legal Suite</a></li>
+                        <li><a href="#insights" class="hover:text-[#D4AF37] transition">Strategic Insights</a></li>
+                        <li><a href="#contact" class="hover:text-[#D4AF37] transition">Book Consultation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect -->
+                <div>
+                    <h4 class="text-slate-900 font-bold serif text-sm mb-6 uppercase tracking-widest">Connect</h4>
+                    <ul class="space-y-4 text-xs text-slate-500">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-[#D4AF37] mt-1 mr-3"></i>
+                            <span>Dubai & Abu Dhabi,<br>United Arab Emirates</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-[#D4AF37] mr-3"></i>
+                            <a href="#" class="hover:text-[#D4AF37] transition">+971 50 000 0000</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-envelope text-[#D4AF37] mr-3"></i>
+                            <a href="mailto:info@agsslegal.com" class="hover:text-[#D4AF37] transition">info@agsslegal.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-[10px] text-slate-400 uppercase tracking-widest font-medium">
+                    &copy; 2025 AGSS LEGAL CONSULTANCY L.L.C – S.P.C. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI MODAL -->
+    <div id="ai-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeAIModal()"></div>
+        <div class="bg-white rounded-xl w-full max-w-2xl relative z-10 shadow-2xl overflow-hidden flex flex-col max-h-[80vh] transition-all transform modal-enter">
+            <div class="p-6 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                <h3 class="font-bold text-slate-900" id="ai-modal-title">AI Tool</h3>
+                <button onclick="closeAIModal()" class="text-slate-400 hover:text-slate-900"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            <div class="p-6 overflow-y-auto flex-grow">
+                <textarea id="ai-user-input" class="w-full border border-slate-200 rounded p-4 text-sm focus:border-[#D4AF37] outline-none min-h-[100px]" placeholder="Describe your legal or business query here..."></textarea>
+                <div id="ai-output-area" class="mt-6 hidden bg-slate-50 p-4 rounded border border-slate-100 text-sm text-slate-700 leading-relaxed prose prose-sm max-w-none">
+                    <div id="ai-result-text"></div>
+                </div>
+            </div>
+            <div class="p-6 border-t border-slate-100 bg-slate-50">
+                <button id="ai-generate-btn" onclick="executeAI()" class="w-full bg-[#D4AF37] text-white py-3 rounded font-bold uppercase tracking-widest text-xs hover:bg-[#b59026] transition shadow-md">Generate Analysis</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CAREER MODAL (NEW) -->
+    <div id="career-modal" class="fixed inset-0 z-[120] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/90 backdrop-blur-md" onclick="closeCareerModal()"></div>
+        <div class="bg-white rounded-xl w-full max-w-2xl relative z-10 shadow-2xl overflow-hidden flex flex-col max-h-[90vh] transition-all transform modal-enter">
+            <!-- Header -->
+            <div class="p-6 border-b border-slate-100 flex justify-between items-center bg-slate-50">
+                <div>
+                    <span class="text-[10px] font-bold text-white bg-[#020617] px-2 py-1 rounded uppercase tracking-wider mb-1 inline-block">Recruitment</span>
+                    <h3 class="text-xl font-bold serif text-slate-900">Application Portal</h3>
+                </div>
+                <button onclick="closeCareerModal()" class="text-slate-400 hover:text-slate-900"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            
+            <!-- Form Body -->
+            <div class="p-8 overflow-y-auto custom-scrollbar">
+                <form id="career-form" onsubmit="handleCareerSubmit(event)" class="space-y-6">
+                    
+                    <!-- Personal Details -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-2 block">Full Name</label>
+                            <input type="text" required class="w-full bg-slate-50 border border-slate-200 p-3 rounded-lg text-sm focus:border-[#D4AF37] outline-none">
+                        </div>
+                        <div>
+                            <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-2 block">Contact Number</label>
+                            <input type="tel" required class="w-full bg-slate-50 border border-slate-200 p-3 rounded-lg text-sm focus:border-[#D4AF37] outline-none">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-2 block">Email Address</label>
+                            <input type="email" required class="w-full bg-slate-50 border border-slate-200 p-3 rounded-lg text-sm focus:border-[#D4AF37] outline-none">
+                        </div>
+                    </div>
+
+                    <!-- Professional Brief -->
+                    <div>
+                        <label class="text-[10px] uppercase tracking-widest font-bold text-slate-400 ml-1 mb-2 block">Professional Brief</label>
+                        <textarea rows="3" placeholder="Tell us about your expertise and why you fit AGSS..." class="w-full bg-slate-50 border border-slate-200 p-3 rounded-lg text-sm focus:border-[#D4AF37] outline-none"></textarea>
+                    </div>
+
+                    <!-- Uploads -->
+                    <div class="space-y-4 pt-4 border-t border-slate-100">
+                        <h4 class="text-sm font-bold text-slate-900 serif">Documents</h4>
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <!-- CV Upload -->
+                            <div class="relative group">
+                                <label class="block bg-slate-50 border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:border-[#D4AF37] transition">
+                                    <i class="fa-solid fa-file-pdf text-2xl text-slate-300 mb-2 group-hover:text-[#D4AF37] transition"></i>
+                                    <span class="block text-[10px] uppercase font-bold text-slate-500">Attach CV</span>
+                                    <input type="file" class="hidden" accept=".pdf,.doc,.docx">
+                                </label>
+                            </div>
+                            <!-- Cover Letter Upload -->
+                            <div class="relative group">
+                                <label class="block bg-slate-50 border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:border-[#D4AF37] transition">
+                                    <i class="fa-solid fa-envelope-open-text text-2xl text-slate-300 mb-2 group-hover:text-[#D4AF37] transition"></i>
+                                    <span class="block text-[10px] uppercase font-bold text-slate-500">Cover Letter</span>
+                                    <input type="file" class="hidden" accept=".pdf,.doc,.docx">
+                                </label>
+                            </div>
+                            <!-- Portfolio Upload -->
+                            <div class="relative group">
+                                <label class="block bg-slate-50 border-2 border-dashed border-slate-300 rounded-lg p-4 text-center cursor-pointer hover:border-[#D4AF37] transition">
+                                    <i class="fa-solid fa-briefcase text-2xl text-slate-300 mb-2 group-hover:text-[#D4AF37] transition"></i>
+                                    <span class="block text-[10px] uppercase font-bold text-slate-500">Portfolio</span>
+                                    <input type="file" class="hidden" accept=".pdf,.zip">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full bg-[#D4AF37] text-[#020617] py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-slate-900 hover:text-white transition shadow-lg mt-4">
+                        Submit Application
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- INSIGHT MODAL -->
+    <div id="insight-modal" class="fixed inset-0 z-[110] hidden flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeInsightModal()"></div>
+        <div class="bg-white rounded-xl w-full max-w-3xl relative z-10 shadow-2xl flex flex-col max-h-[85vh] overflow-hidden">
+            <div class="p-6 border-b border-slate-100 flex justify-between items-start bg-slate-50">
+                <div>
+                    <span id="modal-category" class="text-[10px] font-bold text-white bg-[#D4AF37] px-2 py-1 rounded uppercase tracking-wider mb-2 inline-block">Category</span>
+                    <h3 id="modal-title" class="text-2xl font-bold serif text-slate-900">Title</h3>
+                    <p id="modal-date" class="text-xs text-slate-400 mt-1 font-mono">Date</p>
+                </div>
+                <button onclick="closeInsightModal()" class="text-slate-400 hover:text-slate-900"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            <div class="p-8 overflow-y-auto custom-scrollbar">
+                <h4 class="text-xs font-bold uppercase tracking-widest text-[#D4AF37] mb-4">Executive Summary</h4>
+                <p id="modal-summary" class="text-slate-600 leading-relaxed mb-8 text-sm"></p>
+                
+                <h4 class="text-xs font-bold uppercase tracking-widest text-[#D4AF37] mb-4">Action Plan</h4>
+                <div id="modal-actions" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const apiKey = ""; // API Key Placeholder
+        let currentAiTool = null;
+
+        // --- CANVAS ANIMATION (Gold on Light) ---
+        const canvas = document.getElementById('nexus-canvas');
+        const ctx = canvas.getContext('2d');
+        let width, height, particles = [];
+
+        function resize() {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        }
+
+        function initParticles() {
+            particles = [];
+            const count = Math.floor(width * height / 15000);
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.5,
+                    vy: (Math.random() - 0.5) * 0.5,
+                    size: Math.random() * 2 + 0.5
+                });
+            }
+        }
+
+        function drawParticles() {
+            ctx.clearRect(0, 0, width, height);
+            ctx.fillStyle = '#D4AF37'; // Gold
+            ctx.strokeStyle = 'rgba(212, 175, 55, 0.2)'; // Faint Gold Lines
+
+            particles.forEach((p, i) => {
+                p.x += p.vx; p.y += p.vy;
+                if (p.x < 0 || p.x > width) p.vx *= -1;
+                if (p.y < 0 || p.y > height) p.vy *= -1;
+
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fill();
+
+                for (let j = i + 1; j < particles.length; j++) {
+                    const p2 = particles[j];
+                    const d = Math.sqrt((p.x - p2.x)**2 + (p.y - p2.y)**2);
+                    if (d < 100) {
+                        ctx.beginPath();
+                        ctx.moveTo(p.x, p.y);
+                        ctx.lineTo(p2.x, p2.y);
+                        ctx.lineWidth = 1 - d / 100;
+                        ctx.stroke();
+                    }
+                }
+            });
+            requestAnimationFrame(drawParticles);
+        }
+
+        window.addEventListener('resize', () => { resize(); initParticles(); });
+        resize(); initParticles(); drawParticles();
+
+        // --- SCROLL REVEAL ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal-on-scroll').forEach(el => observer.observe(el));
+
+        // --- SERVICES DATA ---
+        const servicesData = {
+            legal: {
+                title: "Strategic Legal Advisory Core",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        As a Strategic Legal Advisor, AGSS provides businesses, CEOs, and decision-makers with high-impact legal guidance that strengthens operations, reduces risks, and ensures full compliance with UAE laws. With expertise in corporate, commercial, compliance, and dispute resolution matters, we help clients make confident and informed decisions.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Core Pillars of Strategic Legal Advisory</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                        <!-- Pillar 1 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">1️⃣ Corporate & Commercial</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">We support companies with strategic legal advice across all corporate and commercial matters.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Company formation & restructuring</li>
+                                    <li>Drafting/reviewing commercial agreements</li>
+                                    <li>Shareholder & partnership guidance</li>
+                                    <li>Business governance & compliance structures</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Pillar 2 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">2️⃣ Regulatory Compliance</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Helping businesses meet regulatory obligations and reduce exposure to legal risks.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Compliance audits & gap analysis</li>
+                                    <li>Data protection & privacy strategy</li>
+                                    <li>Anti-money laundering (AML) compliance</li>
+                                    <li>Full regulatory mapping for UAE laws</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">3️⃣ Dispute Resolution</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Strategic and pre-litigation advisory that helps clients resolve disputes efficiently.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Legal memoranda & pleadings</li>
+                                    <li>Negotiation & settlement strategy</li>
+                                    <li>Court preparation & documentation</li>
+                                    <li>Arbitration support (DIAC, ADGM, DIFC)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 4 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">4️⃣ Employment & HR Legal</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Accurate and up-to-date HR and employment legal guidance.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Drafting employment contracts</li>
+                                    <li>HR policy and compliance manuals</li>
+                                    <li>Termination & disciplinary procedures</li>
+                                    <li>Representation in labour disputes</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 5 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 1,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">5️⃣ Contract Drafting</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Clear, enforceable, and risk-controlled contracts that protect your interests.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Commercial agreements & SPAs</li>
+                                    <li>FIDIC & Construction Contracts</li>
+                                    <li>Service and consultancy contracts</li>
+                                    <li>MOUs & NDAs</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 6 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">Retainer Based</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">6️⃣ Business Strategy</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">High-level legal strategy that aligns with corporate goals.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Legal risk forecasting</li>
+                                    <li>Business model compliance</li>
+                                    <li>Board-level advisory</li>
+                                    <li>Policy and governance structuring</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                         <!-- Pillar 7 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group md:col-span-2 relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">7️⃣ Corporate Training</h5>
+                                <div class="flex flex-col md:flex-row gap-4 justify-between">
+                                    <p class="text-slate-500 text-xs mb-3 leading-relaxed md:w-1/2">Tailored training programs that strengthen internal compliance and team capability.</p>
+                                    <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 md:w-1/2 group-hover:text-slate-800 transition">
+                                        <li>AML & financial compliance training</li>
+                                        <li>HR and labour law workshops</li>
+                                        <li>Internal investigation procedures</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "VIEW FEES", 
+                        action: "document.getElementById('pricing').scrollIntoView()", 
+                        className: "border border-[#D4AF37] text-[#D4AF37] px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-[#D4AF37] hover:text-[#050A19] transition"
+                    },
+                    { 
+                        text: "FREE CONSULT", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            },
+            litigation: {
+                title: "Litigation & Dispute Resolution",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        Expert representation across all UAE court levels (First Instance, Appeal, Cassation). We specialize in complex litigation, ensuring your rights are aggressively defended in Civil, Real Estate, Labour, and Criminal matters.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Specialized Litigation Services</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+                        <!-- 1. Civil Case -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 5,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">1️⃣ Civil Case</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Comprehensive representation in civil disputes, breach of contract, and debt recovery.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Case filing & pleading drafting</li>
+                                    <li>Expert witness coordination</li>
+                                    <li>Appeal & Cassation stages</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 2. Real Estate Case -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 4,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">2️⃣ Real Estate Case</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Handling property disputes, developer delays, and SPA cancellations.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Project cancellation claims</li>
+                                    <li>Oqood & title deed disputes</li>
+                                    <li>Developer negotiation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 3. RDC Rental Case -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">3️⃣ RDC Rental Case</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Specialized representation at the Rental Dispute Center (RDC).</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Eviction notices & filings</li>
+                                    <li>Rent increase disputes</li>
+                                    <li>Deposit refund claims</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 4. Family Case -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 5,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">4️⃣ Family Case</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Sensitive and discreet handling of personal status matters.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Divorce & separation</li>
+                                    <li>Child custody & alimony</li>
+                                    <li>Inheritance & wills</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 5. Labor Case -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">5️⃣ Labor Case</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Representing employers and employees in MOHRE and labor court disputes.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Arbitrary dismissal claims</li>
+                                    <li>Unpaid salary & benefits</li>
+                                    <li>Absconding case removal</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 6. Execution & Enforcement -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">6️⃣ Execution & Enforcement</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Turning court judgments into actual recovery of funds and assets.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Asset tracing & seizure</li>
+                                    <li>Bank account freezing</li>
+                                    <li>Travel ban implementation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 7. Cheque Collection -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">7️⃣ Cheque Collection</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Fast-track legal action for bounced cheques and debt recovery.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Performance orders</li>
+                                    <li>Criminal & civil filings</li>
+                                    <li>Settlement negotiation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 8. Police Complaint -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">8️⃣ Police Complaint</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Assistance with filing criminal complaints and police station representation.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Fraud & breach of trust</li>
+                                    <li>Cybercrime reporting</li>
+                                    <li>Representation in investigation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "DISCUSS CASE", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            },
+            strategy: {
+                title: "Strategic Corporate Advisory & Governance",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        High-level advisory for complex corporate maneuvers. We align legal frameworks with business strategy to drive growth, manage crisis, and ensure long-term sustainability.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Strategic Pillars</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                        <!-- 1. Legal Risk Management -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 5,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">1️⃣ Legal Risk Management & Compliance</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Proactive identification and mitigation of legal threats before they impact operations.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Comprehensive risk audits</li>
+                                    <li>Regulatory gap analysis</li>
+                                    <li>Compliance framework design</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 2. Corp Structuring -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 10,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">2️⃣ Corporate Structuring & Strategy</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Aligning your corporate entity structure with long-term business goals and tax efficiency.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Holding company (SPV) setup</li>
+                                    <li>Cross-border restructuring</li>
+                                    <li>Business strategy alignment</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 3. Contract Strategy & FIDIC -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 4,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">3️⃣ Contract Strategy & FIDIC</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Advanced negotiation and drafting for high-value construction and commercial contracts.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>FIDIC Red/Yellow/Silver books</li>
+                                    <li>Negotiation excellence strategy</li>
+                                    <li>Risk allocation analysis</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 4. Dispute Avoidance -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">4️⃣ Dispute Avoidance Strategy</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Pre-emptive measures to resolve conflicts without resorting to costly litigation.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Mediation & conciliation</li>
+                                    <li>Settlement framework design</li>
+                                    <li>Early case assessment</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 5. Regulatory Advisory -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">5️⃣ Regulatory Advisory & Govt Relations</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Navigating complex government regulations and securing high-level approvals.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Policy advocacy</li>
+                                    <li>Government liaison strategy</li>
+                                    <li>Permit acquisition planning</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 6. Corp Governance -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 6,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">6️⃣ Corporate Governance & Policy</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Developing internal policies that ensure transparency, accountability, and ethical conduct.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Board charters & bylaws</li>
+                                    <li>Code of ethics development</li>
+                                    <li>Whistleblower policies</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 7. High-Stake Transactions -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 15,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">7️⃣ Strategic Advisory (High-Stake)</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Legal counsel for mergers, acquisitions, and multi-million dirham investments.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>M&A due diligence</li>
+                                    <li>Deal structuring & negotiation</li>
+                                    <li>Investment protection</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 8. Crisis Management -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">Retainer</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-10">8️⃣ Crisis Management & Response</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Rapid legal response planning for corporate emergencies and reputational threats.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4">
+                                    <li>Emergency response teams</li>
+                                    <li>Media & legal comms strategy</li>
+                                    <li>Regulatory intervention handling</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "BOOK CONSULTATION", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            },
+            hr: {
+                title: "Strategic Human Capital Consultancy",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        Aligning your workforce strategy with UAE Labor Law (MOHRE) and global best practices. We build compliant, scalable HR infrastructures that attract top talent, drive performance, and mitigate organizational risk.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Core Pillars of HR Excellence</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                        <!-- Pillar 1 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">1️⃣ Talent Acquisition</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Strategic recruitment frameworks to identify and secure top-tier talent.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Executive search & headhunting strategy</li>
+                                    <li>Job description & competency mapping</li>
+                                    <li>Assessment center design</li>
+                                    <li>Onboarding & induction process</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Pillar 2 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 5,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">2️⃣ HR Policy & Compliance</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Watertight policies ensuring full MOHRE compliance and operational clarity.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Employee Handbooks (Bilingual)</li>
+                                    <li>Code of Conduct & Ethics</li>
+                                    <li>Leave, attendance & remote work policies</li>
+                                    <li>Disciplinary & grievance frameworks</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 4,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">3️⃣ Performance Management</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Data-driven systems to measure, manage, and maximize employee output.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>KPI & OKR framework design</li>
+                                    <li>Appraisal cycle management</li>
+                                    <li>Performance Improvement Plans (PIP)</li>
+                                    <li>Succession planning strategies</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 4 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 4,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">4️⃣ Comp & Benefits</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Fair and competitive reward structures to retain your best performers.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Salary benchmarking & grading</li>
+                                    <li>Incentive & bonus scheme design</li>
+                                    <li>Payroll structure optimization</li>
+                                    <li>WPS & end-of-service advisory</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 5 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">5️⃣ Workforce Planning</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Designing the optimal organizational structure for your business goals.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Organizational chart development</li>
+                                    <li>Manpower budgeting & forecasting</li>
+                                    <li>Role analysis & job design</li>
+                                    <li>Change management support</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 6 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">6️⃣ Employee Relations</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Fostering a positive culture and resolving internal conflicts professionally.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Internal dispute mediation</li>
+                                    <li>Employee engagement surveys</li>
+                                    <li>Retention strategy development</li>
+                                    <li>Exit interview analysis</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                         <!-- Pillar 7 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group md:col-span-2 relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">7️⃣ HR Audit & Risk Check</h5>
+                                <div class="flex flex-col md:flex-row gap-4 justify-between">
+                                    <p class="text-slate-500 text-xs mb-3 leading-relaxed md:w-1/2">A comprehensive health check of your HR function to identify legal risks and efficiency gaps.</p>
+                                    <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 md:w-1/2 group-hover:text-slate-800 transition">
+                                        <li>MOHRE compliance gap analysis</li>
+                                        <li>Employee file & documentation review</li>
+                                        <li>Policy effectiveness audit</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "VIEW FEES", 
+                        action: "document.getElementById('pricing').scrollIntoView()", 
+                        className: "border border-[#D4AF37] text-[#D4AF37] px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-[#D4AF37] hover:text-[#050A19] transition"
+                    },
+                    { 
+                        text: "FREE CONSULT", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            },
+            pro: {
+                title: "Strategic Government Liaison (PRO)",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        Navigating UAE bureaucracy with precision and speed. Our direct VIP channels with government departments ensure rapid processing of visas, licenses, and permits. We minimize administrative friction, allowing you to focus on core business operations.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Core Pillars of Government Relations</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                        <!-- Pillar 1 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 1,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">1️⃣ Visa & Residency</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">End-to-end processing for all UAE residency types.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Employment & Partner Visas</li>
+                                    <li>Investor & Freelance Visas</li>
+                                    <li>Green Visa Applications</li>
+                                    <li>Visa Cancellation & Holds</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Pillar 2 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 5,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">2️⃣ Golden Visa (VIP)</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Exclusive nomination and processing for the 10-year residency.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Investors (Real Estate/Deposit)</li>
+                                    <li>Entrepreneurs & Specialized Talent</li>
+                                    <li>Executive Directors & CEOs</li>
+                                    <li>Nomination File Preparation</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">3️⃣ Licensing & Approvals</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Lifecycle management of your corporate trade license.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Trade License Renewal (DED/FZ)</li>
+                                    <li>Activity Amendments & Additions</li>
+                                    <li>License Freezing & Unfreezing</li>
+                                    <li>Instant License Issuance</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 4 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 1,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">4️⃣ Regulatory Permits</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Securing NOCs and permits from external government bodies.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Dubai Municipality & Civil Defense</li>
+                                    <li>KHDA (Education) & DHA (Health)</li>
+                                    <li>RERA (Real Estate) Approvals</li>
+                                    <li>SIRA (Security) Compliance</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 5 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">5️⃣ Family Sponsorship</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Bring your dependents to the UAE with zero hassle.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Spouse & Children Sponsorship</li>
+                                    <li>Parents Sponsorship</li>
+                                    <li>Domestic Worker/Nanny Visa</li>
+                                    <li>Humanitarian Cases</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 6 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">6️⃣ Document Services</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Authentication and translation for legal use.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>MOFA Attestation</li>
+                                    <li>Legal Translation (Certified)</li>
+                                    <li>Notary Public Coordination</li>
+                                    <li>Embassy Legalization</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                         <!-- Pillar 7 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group md:col-span-2 relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 800</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">7️⃣ VIP Medical & Biometrics</h5>
+                                <div class="flex flex-col md:flex-row gap-4 justify-between">
+                                    <p class="text-slate-500 text-xs mb-3 leading-relaxed md:w-1/2">Skip the queues with our fast-track VIP medical fitness and Emirates ID biometric services.</p>
+                                    <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 md:w-1/2 group-hover:text-slate-800 transition">
+                                        <li>2-Hour VIP Medical Results</li>
+                                        <li>Door-to-Door Biometrics</li>
+                                        <li>Emirates ID Typing & Delivery</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "VIEW FEES", 
+                        action: "document.getElementById('pricing').scrollIntoView()", 
+                        className: "border border-[#D4AF37] text-[#D4AF37] px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-[#D4AF37] hover:text-[#050A19] transition"
+                    },
+                    { 
+                        text: "FREE CONSULT", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            },
+            corp: {
+                title: "Integrated Corporate Solutions",
+                customContent: `
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed border-l-4 border-[#D4AF37] pl-4 font-light">
+                        From market entry to exit strategies. We act as your strategic partner for the entire lifecycle of your corporate entity in the UAE. Whether structuring a complex holding company or streamlining a liquidation, we ensure tax efficiency, compliance, and asset protection.
+                    </p>
+                    
+                    <h4 class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm mb-6">🔹 Core Pillars of Corporate Excellence</h4>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+                        <!-- Pillar 1 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 12,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">1️⃣ Company Formation</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Establishing robust legal entities in Mainland and Free Zones.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Mainland LLC Setup (DED)</li>
+                                    <li>Free Zone Company (DMCC/IFZA/Meydan)</li>
+                                    <li>Offshore Company (JAFZA/RAK ICC)</li>
+                                    <li>Branch of Foreign Company</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Pillar 2 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">2️⃣ Bank Account Opening</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Strategic assistance to navigate complex banking compliance.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Document Profile Preparation</li>
+                                    <li>Banker Introduction & Negotiation</li>
+                                    <li>Compliance Q&A Support</li>
+                                    <li>Digital Banking Solutions</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 3 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 15,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">3️⃣ Corporate Structuring</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Advanced legal structures for asset protection and investment.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Holding Companies (SPV/SPC)</li>
+                                    <li>Foundation Setup (DIFC/ADGM)</li>
+                                    <li>Restructuring & Mergers</li>
+                                    <li>Share Transfer & Amendments</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 4 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 8,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">4️⃣ Liquidation & Insolvency</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Formal exit strategies and company closing procedures.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>License Deregistration</li>
+                                    <li>Liquidator Appointment</li>
+                                    <li>Final Audit Report</li>
+                                    <li>Clearance Certificates (Govt/Bank)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 5 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 3,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">5️⃣ Local Partner Services</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Reliable local sponsorship for mainland compliance.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>Corporate Local Nominee</li>
+                                    <li>Local Service Agent (LSA)</li>
+                                    <li>Side Agreements for 100% Control</li>
+                                    <li>Power of Attorney Management</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Pillar 6 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 1,500</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">6️⃣ Tax & Accounting Setup</h5>
+                                <p class="text-slate-500 text-xs mb-3 leading-relaxed">Financial compliance foundations for new entities.</p>
+                                <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 group-hover:text-slate-800 transition">
+                                    <li>VAT Registration & Filing</li>
+                                    <li>Corporate Tax Registration</li>
+                                    <li>Bookkeeping Setup</li>
+                                    <li>Auditor Appointment</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                         <!-- Pillar 7 -->
+                        <div class="service-card p-6 rounded-xl border border-slate-200 transition group md:col-span-2 relative">
+                            <div class="relative z-10">
+                                <div class="absolute top-0 right-0 text-[#D4AF37] text-[10px] font-bold border border-[#D4AF37] px-2 py-1 rounded">From AED 2,000</div>
+                                <h5 class="text-slate-900 font-bold mb-2 serif pr-20">7️⃣ Office & Space Solutions</h5>
+                                <div class="flex flex-col md:flex-row gap-4 justify-between">
+                                    <p class="text-slate-500 text-xs mb-3 leading-relaxed md:w-1/2">Physical and virtual office arrangements required for licensing and banking.</p>
+                                    <ul class="space-y-1 text-slate-600 text-xs list-disc pl-4 md:w-1/2 group-hover:text-slate-800 transition">
+                                        <li>Ejari / Sustainability Contract</li>
+                                        <li>Virtual Office & Desk Space</li>
+                                        <li>Flexi-Desk Agreements</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `,
+                buttons: [
+                    { 
+                        text: "VIEW FEES", 
+                        action: "document.getElementById('pricing').scrollIntoView()", 
+                        className: "border border-[#D4AF37] text-[#D4AF37] px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-[#D4AF37] hover:text-[#050A19] transition"
+                    },
+                    { 
+                        text: "FREE CONSULT", 
+                        action: "document.getElementById('contact').scrollIntoView()", 
+                        className: "bg-slate-900 text-white px-6 py-3 rounded text-xs font-bold tracking-widest hover:bg-slate-700 transition"
+                    }
+                ]
+            }
+        };
+
+        function switchService(key, btn) {
+            if (!btn) btn = document.getElementById('btn-' + key);
+            if (btn) {
+                document.querySelectorAll('.tab-btn').forEach(b => {
+                    b.classList.remove('active', 'text-[#D4AF37]', 'border-[#020617]');
+                    b.classList.add('text-slate-500', 'border-slate-300');
+                });
+                btn.classList.add('active', 'text-[#D4AF37]', 'border-[#020617]');
+                btn.classList.remove('text-slate-500', 'border-slate-300');
+            }
+            const container = document.getElementById('service-content-area');
+            const data = servicesData[key];
+            const contentHtml = data.customContent ? data.customContent : `<div class="text-slate-600 leading-relaxed">${data.content}</div>`;
+            let buttonsHtml = '';
+            if (data.buttons) {
+                buttonsHtml = `<div class="mt-8 flex gap-4">${data.buttons.map(b => `<button onclick="${b.action}" class="${b.className}">${b.text}</button>`).join('')}</div>`;
+            }
+            container.innerHTML = `<div class="animate-fadeIn"><h3 class="text-2xl font-bold text-slate-900 serif mb-4">${data.title}</h3>${contentHtml}${buttonsHtml}</div>`;
+            document.querySelectorAll('#service-content-area .service-card').forEach(el => observer.observe(el));
+        }
+
+        document.addEventListener('DOMContentLoaded', () => { switchService('legal', document.getElementById('btn-legal')); });
+
+        // --- BLOG LOGIC ---
+        const blogTopics = [
+            // --- LEGAL & CORPORATE STRUCTURE ---
+            { 
+                title: "How to Choose the Right Company Structure in the UAE", 
+                category: "Corporate Setup", 
+                date: "Jan 15, 2025", 
+                excerpt: "LLC vs. SPC vs. Free Zone: A strategic comparison for investors.", 
+                summary: "Choosing between Mainland LLC, Sole Proprietorship (SPC), or Free Zone is the single most critical decision for market entry. It dictates your liability, scope of trade, and visa quotas.", 
+                actions: ["Define target market scope.", "Compare 3-year cost projections."] 
+            },
+            { 
+                title: "Most Common Contract Mistakes Businesses Make", 
+                category: "Legal Contracts", 
+                date: "Jan 12, 2025", 
+                excerpt: "Avoid costly litigation by fixing these drafting errors.", 
+                summary: "Ambiguous termination clauses and undefined jurisdiction often lead to prolonged disputes. This guide highlights the red flags in commercial agreements.", 
+                actions: ["Audit current templates.", "Clarify dispute jurisdiction."] 
+            },
+            { 
+                title: "Understanding UAE Commercial Litigation", 
+                category: "Litigation", 
+                date: "Jan 08, 2025", 
+                excerpt: "Step-by-step guide to the court process for companies.", 
+                summary: "From filing a legal notice to the Court of Cassation. Understanding the timeline and costs of commercial litigation in Dubai Courts.", 
+                actions: ["Preserve all evidence.", "Assess claim viability."] 
+            },
+            { 
+                title: "Corporate Governance in the UAE: 2025 Best Practices", 
+                category: "Compliance", 
+                date: "Jan 05, 2025", 
+                excerpt: "Aligning with new federal decrees on accountability.", 
+                summary: "Good governance is no longer optional. Learn how to structure boards and implement internal controls that satisfy UAE regulators.", 
+                actions: ["Draft board charter.", "Appoint compliance officer."] 
+            },
+            { 
+                title: "UAE Labour Law Explained: Employer Rights 2025", 
+                category: "Legal/HR", 
+                date: "Dec 28, 2024", 
+                excerpt: "Navigating the latest MOHRE updates for employers.", 
+                summary: "A breakdown of the new employment types, flexible working models, and non-discrimination rules introduced by the latest Federal Decree-Law.", 
+                actions: ["Update employment contracts.", "Review leave policies."] 
+            },
+            { 
+                title: "Drafting Legally Strong Contracts", 
+                category: "Legal Contracts", 
+                date: "Dec 20, 2024", 
+                excerpt: "Techniques to reduce business risk through precise drafting.", 
+                summary: "How to use specific language to limit liability, ensure payment security, and define scope clearly to prevent scope creep.", 
+                actions: ["Define payment milestones.", "Include force majeure."] 
+            },
+            { 
+                title: "What Foreign Investors Should Know Before Entry", 
+                category: "Market Entry", 
+                date: "Dec 15, 2024", 
+                excerpt: "Critical legal and cultural insights for Dubai business.", 
+                summary: "Beyond the license: Understanding local partnerships, banking requirements, and cultural nuances in UAE business negotiations.", 
+                actions: ["Secure local counsel.", "Plan banking lead time."] 
+            },
+            { 
+                title: "Top Reasons Companies Face Fines in UAE", 
+                category: "Compliance", 
+                date: "Dec 10, 2024", 
+                excerpt: "The ultimate compliance checklist to avoid penalties.", 
+                summary: "From UBO non-compliance to ESR failures and Emiratisation gaps. A list of the most frequent fines issued to UAE companies.", 
+                actions: ["Submit UBO declaration.", "Check ESR applicability."] 
+            },
+            { 
+                title: "Dispute Resolution: Litigation vs. Arbitration", 
+                category: "Litigation", 
+                date: "Dec 05, 2024", 
+                excerpt: "Choosing the right path for conflict resolution.", 
+                summary: "Comparing the speed, cost, and enforceability of Dubai Courts vs. Arbitration centers like DIAC and ADGM.", 
+                actions: ["Review contract clauses.", "Estimate dispute value."] 
+            },
+            { 
+                title: "Ultimate Guide to VAT & Corporate Tax", 
+                category: "Tax Law", 
+                date: "Nov 30, 2024", 
+                excerpt: "Navigating tax compliance and corporate penalties.", 
+                summary: "A comprehensive look at the 9% Corporate Tax, VAT registration thresholds, and the heavy penalties for non-compliance.", 
+                actions: ["Register for Corp Tax.", "Audit VAT invoices."] 
+            },
+
+            // --- HR CONSULTANCY ---
+            { 
+                title: "Building a High-Performance Team in 2025", 
+                category: "HR Strategy", 
+                date: "Jan 14, 2025", 
+                excerpt: "HR strategies that drive productivity and results.", 
+                summary: "Moving beyond basic KPIs to implement OKRs and performance-driven culture in a diverse UAE workforce.", 
+                actions: ["Set quarterly OKRs.", "Implement 360 feedback."] 
+            },
+            { 
+                title: "Employee Onboarding in the UAE", 
+                category: "HR Ops", 
+                date: "Jan 10, 2025", 
+                excerpt: "A complete 2025 guide for seamless integration.", 
+                summary: "From visa processing to cultural induction. How to ensure new hires are productive from day one while remaining compliant.", 
+                actions: ["Create welcome kit.", "Automate visa tracking."] 
+            },
+            { 
+                title: "Future of HR: AI & Digital Transformation", 
+                category: "HR Tech", 
+                date: "Jan 02, 2025", 
+                excerpt: "Leveraging automation for HR efficiency.", 
+                summary: "How AI is changing recruitment, payroll processing, and employee engagement monitoring in the region.", 
+                actions: ["Audit HR software.", "Train team on AI tools."] 
+            },
+            { 
+                title: "Why Employee Retention Fails", 
+                category: "Talent Mgmt", 
+                date: "Dec 25, 2024", 
+                excerpt: "Root causes of turnover and how to fix them.", 
+                summary: "It's not always about salary. Exploring career progression, management culture, and benefits as retention drivers.", 
+                actions: ["Conduct exit interviews.", "Review benefits package."] 
+            },
+            { 
+                title: "HR Compliance: Avoiding Penalties", 
+                category: "HR Law", 
+                date: "Dec 18, 2024", 
+                excerpt: "Staying safe from MOHRE violations.", 
+                summary: "Crucial updates on WPS, Emiratisation targets, and midday break rules that every HR manager must know.", 
+                actions: ["Check WPS status.", "Monitor Emiratisation %."] 
+            },
+            { 
+                title: "Creating Protective HR Policies", 
+                category: "HR Policy", 
+                date: "Dec 12, 2024", 
+                excerpt: "Legally sound policies that protect your business.", 
+                summary: "Drafting codes of conduct, NDA clauses for employees, and clear disciplinary procedures to mitigate internal risk.", 
+                actions: ["Update employee handbook.", "Sign internal NDAs."] 
+            },
+            { 
+                title: "Annual Leave & Gratuity Guide", 
+                category: "HR Ops", 
+                date: "Dec 08, 2024", 
+                excerpt: "Employer's guide to calculating end-of-service benefits.", 
+                summary: "Demystifying the calculation of gratuity under the new law, including impacts of resignation vs. termination.", 
+                actions: ["Audit leave balances.", "Forecast gratuity liability."] 
+            },
+            { 
+                title: "Cost-Effective HR for SMEs", 
+                category: "HR Strategy", 
+                date: "Nov 28, 2024", 
+                excerpt: "Building systems without hiring full staff.", 
+                summary: "How small businesses can outsource HR functions or use fractional HR directors to maintain professional standards on a budget.", 
+                actions: ["Evaluate outsourcing.", "Digitize records."] 
+            },
+
+            // --- PR & COMMUNICATIONS ---
+            { 
+                title: "Building Strong Corporate Reputation", 
+                category: "PR Strategy", 
+                date: "Jan 13, 2025", 
+                excerpt: "Strategies to enhance brand trust in the UAE market.", 
+                summary: "Reputation is your intangible asset. Learn how to build trust with stakeholders through consistent and transparent communication.", 
+                actions: ["Audit online presence.", "Define brand values."] 
+            },
+            { 
+                title: "Crisis Communication in Emergencies", 
+                category: "Crisis Mgmt", 
+                date: "Jan 07, 2025", 
+                excerpt: "How companies should respond when things go wrong.", 
+                summary: "The golden hour rule: How to react fast, take responsibility, and control the narrative during a corporate crisis.", 
+                actions: ["Draft crisis manual.", "Train spokespersons."] 
+            },
+            { 
+                title: "Media Relations Strategy for GCC", 
+                category: "PR Strategy", 
+                date: "Dec 29, 2024", 
+                excerpt: "Getting your story heard in the Gulf region.", 
+                summary: "Understanding the local media landscape, building relationships with journalists, and crafting stories that resonate locally.", 
+                actions: ["Build media list.", "Create press kit."] 
+            },
+            { 
+                title: "Why Every Company Needs a PR Plan", 
+                category: "PR Strategy", 
+                date: "Dec 22, 2024", 
+                excerpt: "Moving beyond social media posts to real public relations.", 
+                summary: "Social media is distribution; PR is reputation. Why you need a strategic narrative that goes deeper than Instagram likes.", 
+                actions: ["Set PR objectives.", "Identify key messages."] 
+            },
+            { 
+                title: "Brand Messaging Framework 2025", 
+                category: "Branding", 
+                date: "Dec 14, 2024", 
+                excerpt: "Positioning your company for success.", 
+                summary: "How to articulate your value proposition clearly and consistently across all channels to attract the right clients.", 
+                actions: ["Refine elevator pitch.", "Update website copy."] 
+            },
+            { 
+                title: "Press Releases: Boosting Credibility", 
+                category: "PR Ops", 
+                date: "Dec 06, 2024", 
+                excerpt: "Using formal announcements to attract new clients.", 
+                summary: "When to issue a press release and how to write one that gets picked up by major tier-1 publications.", 
+                actions: ["Identify news angles.", "Distribute via wire."] 
+            },
+            { 
+                title: "Psychology of Public Perception", 
+                category: "PR Insight", 
+                date: "Nov 25, 2024", 
+                excerpt: "How consumers trust brands in the digital age.", 
+                summary: "Leveraging social proof, authority, and consistency to build a brand that customers instinctively trust.", 
+                actions: ["Gather testimonials.", "Showcase awards."] 
+            },
+
+            // --- CORPORATE CONSULTANCY & STRATEGY ---
+            { 
+                title: "Scaling Your Business in UAE: 2025 Guide", 
+                category: "Strategy", 
+                date: "Jan 11, 2025", 
+                excerpt: "Strategic roadmap for expansion and growth.", 
+                summary: "From series A funding to regional franchising. A blueprint for taking your UAE SME to the next level.", 
+                actions: ["Analyze unit economics.", "Scout new locations."] 
+            },
+            { 
+                title: "Corporate Strategy vs. Business Strategy", 
+                category: "Strategy", 
+                date: "Jan 04, 2025", 
+                excerpt: "Understanding the difference and why it matters.", 
+                summary: "Corporate strategy decides where you play; business strategy decides how you win. We explain how to align both.", 
+                actions: ["Define vision.", "Set market positioning."] 
+            },
+            { 
+                title: "Why Most Startups Fail", 
+                category: "Business Advisory", 
+                date: "Dec 26, 2024", 
+                excerpt: "And how to build a sustainable model.", 
+                summary: "Cash flow mismanagement and lack of market need are top killers. Learn how to validate your model before scaling.", 
+                actions: ["Review cash flow.", "Validate product-market fit."] 
+            },
+            { 
+                title: "Business Process Optimization", 
+                category: "Operations", 
+                date: "Dec 19, 2024", 
+                excerpt: "Saving time, money, and resources.", 
+                summary: "Identifying bottlenecks in your workflow and using lean methodologies to increase operational efficiency.", 
+                actions: ["Map current processes.", "Eliminate waste."] 
+            },
+            { 
+                title: "Market Entry Strategy for Investors", 
+                category: "Market Entry", 
+                date: "Dec 11, 2024", 
+                excerpt: "What to know before entering the UAE market.", 
+                summary: "Conducting feasibility studies, competitor analysis, and regulatory checks before committing capital.", 
+                actions: ["Conduct feasibility study.", "Analyze competitors."] 
+            },
+            { 
+                title: "Internal Controls for Growing Companies", 
+                category: "Governance", 
+                date: "Dec 03, 2024", 
+                excerpt: "Preventing fraud and ensuring accuracy.", 
+                summary: "As you grow, informal checks fail. Implementing robust financial and operational controls to protect assets.", 
+                actions: ["Segregate duties.", "Implement audits."] 
+            },
+            { 
+                title: "Digital Transformation for SMEs", 
+                category: "Tech Strategy", 
+                date: "Nov 27, 2024", 
+                excerpt: "Where to start and what it costs.", 
+                summary: "Digital transformation isn't just buying software. It's changing how you deliver value. A guide for non-tech businesses.", 
+                actions: ["Assess digital maturity.", "Budget for tech."] 
+            },
+            { 
+                title: "Strategic Planning: Aligning Functions", 
+                category: "Strategy", 
+                date: "Nov 20, 2024", 
+                excerpt: "Aligning Legal, HR & PR for unified growth.", 
+                summary: "Silos kill strategy. How to ensure your legal framework, HR policies, and PR message all pull in the same direction.", 
+                actions: ["Hold cross-dept meeting.", "Align KPIs."] 
+            }
+        ];
+
+        function renderBlog(filter = "") {
+            const list = document.getElementById('blog-list');
+            const filtered = blogTopics.filter(t => t.title.toLowerCase().includes(filter.toLowerCase()) || t.category.toLowerCase().includes(filter.toLowerCase()));
+            list.innerHTML = filtered.map((t, i) => `
+                <div onclick="openInsightModal(${i})" class="service-card p-6 rounded-xl cursor-pointer group flex flex-col justify-between h-full bg-slate-50 border border-slate-100 hover:bg-white transition-colors duration-300">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-[9px] font-bold bg-white border border-slate-200 text-slate-600 px-2 py-1 rounded uppercase tracking-wider group-hover:border-[#D4AF37] group-hover:text-[#D4AF37] transition">${t.category}</span>
+                            <span class="text-[10px] text-slate-400 font-mono">${t.date}</span>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 serif mb-3 leading-tight group-hover:text-[#D4AF37] transition">${t.title}</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed font-light mb-4">${t.excerpt}</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex justify-between items-center mt-auto">
+                        <span class="text-[10px] uppercase tracking-widest text-slate-400 font-bold group-hover:text-slate-900 transition">Read Briefing</span>
+                        <i class="fa-solid fa-arrow-right-long text-slate-300 group-hover:text-[#D4AF37] transition"></i>
+                    </div>
+                </div>
+            `).join('');
+        }
+        document.getElementById('topicSearch').addEventListener('input', (e) => renderBlog(e.target.value));
+        renderBlog();
+
+        function openInsightModal(index) {
+            const topic = blogTopics[index];
+            if(!topic) return;
+            document.getElementById('modal-title').innerText = topic.title;
+            document.getElementById('modal-date').innerText = topic.date;
+            document.getElementById('modal-category').innerText = topic.category;
+            document.getElementById('modal-summary').innerText = topic.summary;
+            document.getElementById('modal-actions').innerHTML = topic.actions.map(a => `<div class="p-4 bg-slate-50 border border-slate-200 rounded flex items-start"><i class="fa-solid fa-check text-[#D4AF37] mt-1 mr-3 text-xs"></i><span class="text-xs text-slate-600 leading-relaxed">${a}</span></div>`).join('');
+            const modal = document.getElementById('insight-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => modal.querySelector('div.relative').classList.add('modal-enter-active'), 10);
+        }
+
+        function closeInsightModal() {
+            const modal = document.getElementById('insight-modal');
+            modal.querySelector('div.relative').classList.remove('modal-enter-active');
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+
+        // --- CAREER MODAL FUNCTIONS ---
+        function openCareerModal() {
+            const modal = document.getElementById('career-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => modal.querySelector('div.relative').classList.add('modal-enter-active'), 10);
+        }
+
+        function closeCareerModal() {
+            const modal = document.getElementById('career-modal');
+            modal.querySelector('div.relative').classList.remove('modal-enter-active');
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+
+        function handleCareerSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerText;
+            btn.innerText = "Application Submitted Successfully ✓";
+            btn.classList.remove('bg-[#D4AF37]', 'text-[#020617]');
+            btn.classList.add('bg-green-600', 'text-white');
+            
+            setTimeout(() => {
+                closeCareerModal();
+                // Reset button after modal closes
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.add('bg-[#D4AF37]', 'text-[#020617]');
+                    btn.classList.remove('bg-green-600', 'text-white');
+                    e.target.reset();
+                }, 500);
+            }, 2000);
+        }
+
+        function openAIModal(tool, title) {
+            currentAiTool = tool;
+            document.getElementById('ai-modal-title').innerText = title;
+            document.getElementById('ai-output-area').classList.add('hidden');
+            const modal = document.getElementById('ai-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => modal.querySelector('div.relative').classList.add('modal-enter-active'), 10);
+        }
+
+        function closeAIModal() {
+            const modal = document.getElementById('ai-modal');
+            modal.querySelector('div.relative').classList.remove('modal-enter-active');
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+
+        function executeAI() {
+            const input = document.getElementById('ai-user-input').value;
+            if(!input) return;
+            const btn = document.getElementById('ai-generate-btn');
+            btn.innerText = "Processing...";
+            btn.disabled = true;
+            const output = document.getElementById('ai-output-area');
+            const result = document.getElementById('ai-result-text');
+            setTimeout(() => {
+                output.classList.remove('hidden');
+                result.innerHTML = `<strong>Analysis for:</strong> ${input}<br><br>Based on UAE regulations, here is a preliminary assessment. Please consult an AGSS advisor for confirmation.<br><br>1. <strong>Legal Feasibility:</strong> High probability of compliance.<br>2. <strong>Risk Factor:</strong> Moderate.<br>3. <strong>Recommendation:</strong> Proceed with initial filing.`;
+                btn.innerText = "Generate Analysis";
+                btn.disabled = false;
+            }, 1500);
+        }
+
+        function handleConsultationSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = "Request Sent ✓";
+            btn.classList.add('bg-green-600', 'text-white');
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-green-600');
+                e.target.reset();
+            }, 3000);
+        }
+
+        // --- CHARTS ---
+        const ctxAdvantage = document.getElementById('advantageChart').getContext('2d');
+        new Chart(ctxAdvantage, {
+            type: 'radar',
+            data: {
+                labels: ['Speed', 'Compliance', 'Cost', 'Strategy', 'Success'],
+                datasets: [{
+                    label: 'AGSS Legal',
+                    data: [95, 100, 90, 98, 98],
+                    backgroundColor: 'rgba(212, 175, 55, 0.2)',
+                    borderColor: '#D4AF37',
+                    borderWidth: 2,
+                    pointBackgroundColor: '#D4AF37'
+                }, {
+                    label: 'Market Avg',
+                    data: [60, 70, 65, 50, 60],
+                    borderColor: '#94a3b8',
+                    borderWidth: 1,
+                    borderDash: [5, 5],
+                    fill: false,
+                    pointRadius: 0
+                }]
+            },
+            options: {
+                scales: { r: { ticks: { display: false }, pointLabels: { font: { size: 10, family: 'Montserrat' } } } },
+                plugins: { legend: { position: 'bottom', labels: { usePointStyle: true, boxWidth: 8 } } }
+            }
+        });
+
+        // --- NEW CHARTS (Market Intelligence) ---
+        
+        // 1. Sector Portfolio (Doughnut)
+        const ctxSector = document.getElementById('sectorChart').getContext('2d');
+        new Chart(ctxSector, {
+            type: 'doughnut',
+            data: {
+                labels: ['General Trading', 'Real Estate', 'Tech & Fintech', 'Construction', 'Healthcare'],
+                datasets: [{
+                    data: [40, 25, 20, 10, 5],
+                    backgroundColor: [
+                        '#D4AF37', // Gold (Dominant)
+                        '#1e293b', // Navy
+                        '#64748b', // Slate
+                        '#94a3b8', // Light Slate
+                        '#e2e8f0'  // Platinum
+                    ],
+                    borderWidth: 0,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: {
+                    legend: { position: 'right', labels: { boxWidth: 10, font: { size: 10, family: 'Montserrat' } } }
+                }
+            }
+        });
+
+        // 2. Intelligence Index (Bar)
+        const ctxIntel = document.getElementById('intelligenceChart').getContext('2d');
+        new Chart(ctxIntel, {
+            type: 'bar',
+            data: {
+                labels: ['Corp Tax', 'Golden Visa', 'Labor Law', 'Business Setup', 'Disputes'],
+                datasets: [{
+                    label: 'Search Volume Intensity',
+                    data: [95, 75, 65, 55, 45],
+                    backgroundColor: [
+                        '#D4AF37', // Critical
+                        '#1e293b',
+                        '#1e293b', 
+                        '#1e293b',
+                        '#1e293b'
+                    ],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: { beginAtZero: true, grid: { display: false }, ticks: { display: false } },
+                    x: { grid: { display: false }, ticks: { font: { size: 9, family: 'Montserrat' } } }
+                },
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
